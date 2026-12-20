@@ -1,0 +1,22 @@
+# Build output (CMake recreates it; it also holds the downloaded Catch2 sources)
+build/
+cmake-build-*/
+
+# Data written when running the servers and tests
+logs/
+*.log
+*.log.tmp
+chaos_runs/
+
+# Compiled files
+*.exe
+*.o
+*.obj
+*.a
+
+# Editor / tool files
+.vscode/
+.vs/
+.idea/
+.cache/
+compile_commands.json
